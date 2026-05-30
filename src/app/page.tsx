@@ -144,7 +144,7 @@ export default function LandingPage() {
 
       <div id="testimonials" data-section="testimonials" className="mx-auto px-4 md:px-6">
         <TestimonialCardFifteen
-          testimonial="\"RIWAJ consistently delivers on quality and style. Their pieces are a cornerstone of my wardrobe, always receiving compliments. The leather accessories are truly a cut above.\""
+          testimonial=""RIWAJ consistently delivers on quality and style. Their pieces are a cornerstone of my wardrobe, always receiving compliments. The leather accessories are truly a cut above.""
           rating={5}
           author="Marcus Thorne, Fashion Critic"
           avatars={[
