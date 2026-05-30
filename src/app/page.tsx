@@ -85,7 +85,8 @@ export default function LandingPage() {
           useInvertedBackground={false}
           features={[
             {
-              title: "Exceptional Fabrics",              description: "Sourced globally, our fabrics offer unparalleled comfort and durability, ensuring your garments look and feel exquisite season after season.",              phoneOne: {
+              title: "Exceptional Fabrics",              description: "Sourced globally, our fabrics offer unparalleled comfort and durability, ensuring your garments look and feel exquisite season after season.",              
+              phoneOne: {
                 imageSrc: "http://img.b2bpic.net/free-photo/close-up-wool-texture-details_23-2149620490.jpg", imageAlt: "man wearing elegant formal shirt"
               },
               phoneTwo: {
@@ -93,7 +94,8 @@ export default function LandingPage() {
               }
             },
             {
-              title: "Precision Tailoring",              description: "Every stitch reflects our dedication to perfection. Our apparel is expertly cut and tailored to provide an impeccable fit that complements your physique.",              phoneOne: {
+              title: "Precision Tailoring",              description: "Every stitch reflects our dedication to perfection. Our apparel is expertly cut and tailored to provide an impeccable fit that complements your physique.",              
+              phoneOne: {
                 imageSrc: "http://img.b2bpic.net/free-photo/portrait-young-pretty-teenage-girl-listening-music_171337-8879.jpg", imageAlt: "man wearing stylish blue jeans"
               },
               phoneTwo: {
