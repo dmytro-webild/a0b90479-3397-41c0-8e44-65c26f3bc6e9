@@ -86,26 +86,26 @@ export default function LandingPage() {
           features={[
             {
               title: "Exceptional Fabrics",              description: "Sourced globally, our fabrics offer unparalleled comfort and durability, ensuring your garments look and feel exquisite season after season.",              phoneOne: {
-                imageSrc: "http://img.b2bpic.net/free-photo/close-up-wool-texture-details_23-2149620490.jpg",                imageAlt: "man wearing elegant formal shirt"
+                imageSrc: "http://img.b2bpic.net/free-photo/close-up-wool-texture-details_23-2149620490.jpg", imageAlt: "man wearing elegant formal shirt"
               },
               phoneTwo: {
-                imageSrc: "http://img.b2bpic.net/free-photo/portrait-handsome-fashion-stylish-hipster-businessman-model-dressed-elegant-brown-suit-sitting-near-dark-studio_158538-11304.jpg",                imageAlt: "man wearing stylish leather shoes"
+                imageSrc: "http://img.b2bpic.net/free-photo/portrait-handsome-fashion-stylish-hipster-businessman-model-dressed-elegant-brown-suit-sitting-near-dark-studio_158538-11304.jpg", imageAlt: "man wearing stylish leather shoes"
               }
             },
             {
               title: "Precision Tailoring",              description: "Every stitch reflects our dedication to perfection. Our apparel is expertly cut and tailored to provide an impeccable fit that complements your physique.",              phoneOne: {
-                imageSrc: "http://img.b2bpic.net/free-photo/portrait-young-pretty-teenage-girl-listening-music_171337-8879.jpg",                imageAlt: "man wearing stylish blue jeans"
+                imageSrc: "http://img.b2bpic.net/free-photo/portrait-young-pretty-teenage-girl-listening-music_171337-8879.jpg", imageAlt: "man wearing stylish blue jeans"
               },
               phoneTwo: {
-                imageSrc: "http://img.b2bpic.net/free-photo/cropped-portrait-young-african-woman-model-wearing-casual-clothes-showing-her-empty-t-shirt-with-index-finger_273609-2004.jpg",                imageAlt: "man wearing premium t-shirt"
+                imageSrc: "http://img.b2bpic.net/free-photo/cropped-portrait-young-african-woman-model-wearing-casual-clothes-showing-her-empty-t-shirt-with-index-finger_273609-2004.jpg", imageAlt: "man wearing premium t-shirt"
               }
             },
             {
               title: "Timeless Design",              description: "RIWAJ pieces are designed to be staples in your wardrobe, blending contemporary aesthetics with classic appeal to ensure lasting style versatility.",              phoneOne: {
-                imageSrc: "http://img.b2bpic.net/free-photo/woman-s-leg-shoe-near-disco-ball-boots_23-2147972055.jpg",                imageAlt: "man wearing stylish leather shoes"
+                imageSrc: "http://img.b2bpic.net/free-photo/woman-s-leg-shoe-near-disco-ball-boots_23-2147972055.jpg", imageAlt: "man wearing stylish leather shoes"
               },
               phoneTwo: {
-                imageSrc: "http://img.b2bpic.net/free-photo/portrait-handsome-fashion-stylish-hipster-businessman-model-dressed-elegant-brown-suit-glasses-near-dark-wall_158538-11234.jpg",                imageAlt: "man wearing elegant formal shirt"
+                imageSrc: "http://img.b2bpic.net/free-photo/portrait-handsome-fashion-stylish-hipster-businessman-model-dressed-elegant-brown-suit-glasses-near-dark-wall_158538-11234.jpg", imageAlt: "man wearing elegant formal shirt"
               }
             }
           ]}
