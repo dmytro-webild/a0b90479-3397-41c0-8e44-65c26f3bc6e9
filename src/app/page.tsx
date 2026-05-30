@@ -51,8 +51,7 @@ export default function LandingPage() {
           title="Elevate Your Everyday. Timeless Men's Fashion."
           description="Premium apparel and leather accessories crafted for the discerning man. From essential basics to statement pieces, RIWAJ delivers quality without compromise."
           background={{ variant: "radial-gradient" }}
-          buttons={[{ text: "Explore the Collection", href: "#products" }]
-          }
+          buttons={[{ text: "Explore the Collection", href: "#products" }]}
           imageSrc="http://img.b2bpic.net/free-photo/portrait-handsome-confident-stylish-hipster-lambersexual-model-sexy-modern-man-dressed-elegant-black-suit-fashion-male-posing-studio-near-blue-wall-isolated_158538-24065.jpg"
           imageAlt="man in stylish modern suit fashion"
           mediaAnimation="slide-up"
